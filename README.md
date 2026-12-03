@@ -2,7 +2,7 @@
 
 Benvinguts al portal oficial de descàrregues d'**iaDaina**, una aplicació d'escriptori dissenyada per a l'aprenentatge interactiu i l'acompanyament educatiu des d'Infantil fins a Batxillerat.
 
-Aquest repositori funciona com a **aparador directe de descàrregues**: **NO cal** instal·lar Python, llibreries ni tenir coneixements tècnics per fer-la servir. Només cal descarregar el fitxer corresponent al vostre ordinador i obrir-lo.
+Aquest repositori funciona com a **aparador directe de descàrregues**: **NO CAL** instal·lar Python, llibreries ni tenir coneixements tècnics per fer-la servir. Només cal descarregar el fitxer corresponent al vostre ordinador i obrir-lo.
 
 ---
 
@@ -33,6 +33,17 @@ Com que és una aplicació educativa independent (no distribuïda a través de l
 3. Per obrir-la la primera vegada:
    * Feu **clic dret** (o `Control + clic`) sobre **`iaDaina.app`** i seleccioneu **Obre** (*Open*).
    * Si macOS mostra un avís de desenvolupador no identificat, aneu a **Configuració del Sistema > Privadesa i seguretat**, baixeu fins a l'apartat de seguretat i premeu **Obre igualment** (*Open Anyway*).
+
+---
+
+## ⌨️ Dreceres de teclat
+
+Durant l'ús de l'aplicació podeu fer servir aquestes tecles ràpides:
+
+| Tecla | Funció |
+| :--- | :--- |
+| **`F11`** | Activa o desactiva el mode de **pantalla completa** (ideal per a pissarres digitals o tauletes). *(En alguns portàtils pot ser necessari prémer `Fn + F11`)*. |
+| **`Esc`** | **Surt de l'aplicació** de manera ràpida i segura. |
 
 ---
 
