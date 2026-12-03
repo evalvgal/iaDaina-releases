@@ -2,7 +2,7 @@
 
 Benvinguts al portal oficial de descàrregues d'**iaDaina**, una aplicació d'escriptori dissenyada per a l'aprenentatge interactiu i l'acompanyament educatiu des d'Infantil fins a Batxillerat.
 
-Aquest repositori funciona com a **aparador directe de descàrregues**: no cal instal·lar Python, llibreries ni tenir coneixements tècnics per fer-la servir. Només cal descarregar el fitxer corresponent al vostre ordinador i obrir-lo.
+Aquest repositori funciona com a **aparador directe de descàrregues**: **NO cal** instal·lar Python, llibreries ni tenir coneixements tècnics per fer-la servir. Només cal descarregar el fitxer corresponent al vostre ordinador i obrir-lo.
 
 ---
 
