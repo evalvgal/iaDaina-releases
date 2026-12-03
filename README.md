@@ -1,4 +1,4 @@
-# 🎓 iaDaina — Aplicació Educativa Interactiva
+# 🎓 iaDaina — Aplicació Educativa Interactiva de suport
 
 Benvinguts al portal oficial de descàrregues d'**iaDaina**, una aplicació d'escriptori dissenyada per a l'aprenentatge interactiu i l'acompanyament educatiu des d'Infantil fins a Batxillerat.
 
