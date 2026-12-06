@@ -40,12 +40,70 @@ Com que és una aplicació educativa independent (no distribuïda a través de l
 
 ## ⌨️ Dreceres de teclat
 
+### Dreceres generals
+
 Durant l'ús de l'aplicació podeu fer servir aquestes tecles ràpides:
 
 | Tecla | Funció |
 | :--- | :--- |
 | **`F11`** | Activa o desactiva el mode de **pantalla completa** (ideal per a pissarres digitals o tauletes). *(En alguns portàtils pot ser necessari prémer `Fn + F11`)*. |
 | **`Esc`** | **Surt de l'aplicació** de manera ràpida i segura. |
+
+### Dreceres per aplicació
+
+#### Infantil
+
+| Aplicació | Tecla | Funció |
+|-----------|-------|--------|
+| Dibuix animat | **Ctrl + Z** | Desfà l'últim traç. |
+| Dibuix animat | **Ctrl + Y** | Refà el traç desfet. |
+| Lectoescriptura | **Lletra o número** | Escriu l'element (lletra o nombre) que s'ha de resseguir (només a la pantalla d'especificar element). |
+| Lectoescriptura | **Retrocés** | Esborra l'element escrit. |
+| Lectoescriptura | **Intro** | Confirma l'element i inicia l'animació. |
+
+#### Primària
+
+| Aplicació | Tecla | Funció |
+|-----------|-------|--------|
+| Diacrítics | **←** / **→** | Norma anterior / següent. |
+| Paraules (accentuació) | **←** / **→** | Norma anterior / següent (mode normes). |
+| Diftongs i hiats | **Text** | Escriu la separació en síl·labes. |
+| Diftongs i hiats | **Retrocés** | Esborra l'últim caràcter. |
+| Diftongs i hiats | **Intro** | Valida la resposta; un cop corregida, carrega un exercici nou. |
+| Regla DUC | **Espai** / **Intro** | Avança al pas següent. |
+| Regla DUC | **→** / **N** | Genera un nombre nou. |
+| Concepte UDC | **Espai** / **Intro** | Avança al pas següent o al nombre nou. |
+| Descomposició factorial, MCM i MCD, Fraccions (sumes, restes, multiplicacions i divisions), Nombres (sumes, restes, multiplicacions i divisions) | **Espai** / **Intro** | Avança al pas següent. |
+| Descomposició factorial, MCM i MCD, Fraccions (sumes, restes, multiplicacions i divisions), Nombres (sumes, restes, multiplicacions i divisions) | **N** | Genera un exercici nou. |
+
+#### ESO
+
+| Aplicació | Tecla | Funció |
+|-----------|-------|--------|
+| Sintaxi (menú) | **1** / **2** | Inicia el nivell fàcil / difícil. |
+| Sintaxi (exercici) | **Espai** / **Intro** | Avança al pas següent. |
+| Sintaxi (exercici) | **N** | Carrega una frase nova. |
+| Sintaxi (exercici) | **Retrocés** | Torna al menú de nivells. |
+| Equacions | **Espai** / **Intro** | Avança al pas següent. |
+| Equacions | **N** | Genera una equació nova. |
+| Polinomis (menú) | **1** / **2** / **3** / **4** | Inicia la suma / resta / multiplicació / divisió. |
+| Polinomis (exercici) | **Espai** / **Intro** | Avança al pas següent. |
+| Polinomis (exercici) | **N** | Genera un exercici nou. |
+| Polinomis (exercici) | **Retrocés** | Torna al menú d'operacions. |
+| Sistemes | **1** / **2** / **3** | Canvia el mètode: substitució / igualació / reducció. |
+| Sistemes | **Espai** / **Intro** | Avança al pas següent. |
+| Sistemes | **N** | Genera un sistema nou. |
+
+#### Batxillerat
+
+| Aplicació | Tecla | Funció |
+|-----------|-------|--------|
+| Derivades i Integrals (menú) | **1** / **2** / **3** | Inicia el nivell fàcil / intermig / difícil. |
+| Derivades i Integrals (exercici) | **Espai** / **Intro** | Avança al pas següent. |
+| Derivades i Integrals (exercici) | **N** | Genera una funció (o integral) nova. |
+| Derivades i Integrals (exercici) | **Retrocés** | Torna al menú de nivells. |
+
+> Allà on s'indica **Intro**, també funciona la tecla Intro del teclat numèric (excepte a Concepte UDC, Regla DUC, Sumes i Restes de nombres). A Integrals, al menú de nivells també es poden fer servir les xifres 1, 2 i 3 del teclat numèric.
 
 ---
 
