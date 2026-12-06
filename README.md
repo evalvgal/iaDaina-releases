@@ -109,10 +109,25 @@ Durant l'ús de l'aplicació podeu fer servir aquestes tecles ràpides:
 
 ## 📚 Continguts de l'aplicació
 
-L'aplicació organitza les activitats per etapes educatives de manera intuïtiva:
-* **Infantil:** Jocs de traç, motricitat fina i primeres descobertes.
-* **Primària:** Diccionaris interactius, llengua, matemàtiques i activitats de reforç.
-* **ESO i Batxillerat:** Recursos i mòduls d'ampliació curricular.
+L'aplicació organitza les activitats per etapes educatives, amb menús en cascada pensats per a pissarres digitals tàctils:
+
+* **Infantil:** dibuix lliure amb animació i lectoescriptura de lletres i nombres (0-9) resseguint amb el dit.
+* **Primària:**
+  * **Llengua:** accentuació (normes i joc de pràctica), accents diacrítics, diftongs i hiats i regla del DUC.
+  * **Matemàtiques:** operacions amb nombres (sumes, restes, multiplicacions i divisions) i amb fraccions, concepte d'UDC, descomposició factorial, m.c.m. i M.C.D.
+* **ESO:**
+  * **Llengua:** anàlisi sintàctica amb arbre sintàctic pas a pas (nivell fàcil i difícil).
+  * **Matemàtiques:** equacions de 1r i 2n grau, polinomis (sumes, restes, multiplicacions i divisions) i sistemes d'equacions (substitució, igualació i reducció).
+* **Batxillerat:**
+  * **Matemàtiques:** derivades i integrals pas a pas, en tres nivells (fàcil, intermig i difícil).
+
+Totes les activitats mostren la resolució pas a pas i generen exercicis nous a l'instant. L'aplicació funciona **100% sense connexió a internet**.
+
+---
+
+## 🤝 Descàrrega lliure i col·laboració
+
+iaDaina es pot descarregar i utilitzar lliurement. Si hi voleu proposar millores, informar d'algun error o col·laborar en el desenvolupament, trobareu el codi font al repositori [iaDaina](https://github.com/evalvgal/iaDaina). Les condicions d'ús i de reutilització del codi s'hi indiquen a la secció de llicència.
 
 ---
 
